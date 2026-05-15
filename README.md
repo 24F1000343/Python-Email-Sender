@@ -77,13 +77,6 @@ This mail is sent using Python
 Email sent successfully!
 
 
-## Future Improvements
-
-- GUI version using Tkinter
-- Send attachments
-- Multiple receiver support
-- HTML email support
-
 ## Author
 
 Rishav Chandra
